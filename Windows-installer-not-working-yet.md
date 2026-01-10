@@ -1,1 +1,0 @@
-Still working on the Windows installer, it's not working yet.  The Mac pkg files seem to install OK.
